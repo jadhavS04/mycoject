@@ -9,7 +9,13 @@
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 
-📖 Full write-up: [Killing Rogue AI Agents with Fungal Logic: Introducing the MYCOJECT Protocol](https://medium.com/@shubhamjadhav04/agentdote-the-antidote-for-rogue-ai-agents-096897e1a8f6)
+## 📖 Read the article
+
+**Agentdote: The Antidote for Rogue AI Agents**
+
+Learn about the concept, biological inspiration, and architecture behind MYCOJECT.
+
+[Read the full article on Medium →](https://medium.com/@shubhamjadhav04/agentdote-the-antidote-for-rogue-ai-agents-096897e1a8f6)
 
 ## In plain English
 
