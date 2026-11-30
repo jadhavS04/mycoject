@@ -4,7 +4,7 @@
 > A fungal-inspired, four-layer containment architecture for multi-agent AI systems:
 > signed kill switches, behavioural tripwires, viral contagion across the agent network, and an
 > infrastructure gateway — all recorded in a tamper-evident audit trail.
-
+[![Live demo](https://img.shields.io/badge/🤗%20Live%20demo-Hugging%20Face-yellow)](https://huggingface.co/spaces/jadhavS04-ai/mycoject-demo)
 [![CI](https://github.com/jadhavS04/mycoject/actions/workflows/ci.yml/badge.svg)](https://github.com/jadhavS04/mycoject/actions)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
