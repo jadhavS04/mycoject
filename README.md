@@ -99,6 +99,24 @@ async def main():
 asyncio.run(main())
 ```
 
+
+## Read-only monitoring dashboard
+
+An optional Streamlit dashboard presents fleet status, sample event severity, and an audit-event table.
+
+```powershell
+python -m pip install -e ".[dev,dashboard]"
+streamlit run dashboard/app.py
+```
+
+The dashboard uses **fictional, static demonstration data only**. It does not connect to live agents, devices, credentials, or networks and cannot issue commands or terminate processes.
+
+## Developer documentation
+
+- [Architecture and trust boundaries](docs/ARCHITECTURE.md)
+- [Local development with VS Code on Windows](docs/LOCAL_DEVELOPMENT.md)
+- [Security policy and limitations](SECURITY.md)
+
 ## Guarantees (and how the code enforces them)
 - **Authenticated** — agents hold only the *public* key; orders and contagion payloads are RSA-PSS/SHA-256 signed. Forged, tampered, re-targeted, stale or replayed orders are rejected and logged.
 - **Self-limiting** — `max_spread_hops` is a hard limit checked at every hop; **loop-safe** via `payload_id` de-duplication.
